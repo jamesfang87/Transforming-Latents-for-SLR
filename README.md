@@ -55,6 +55,20 @@ python src/eval.py \
 ```
 Here, `--skip_raw_baseline` skips the zero-training raw keypoint prototype baseline (mean-pooled XYZ cosine similarity).
 
+# Acknowledgement
+
+We use [SkateFormer](https://github.com/KAIST-VICLab/SkateFormer) as our human pose backbone. Many thanks to their authors for their work and open-sourcing their code.
+```bibtext
+@inproceedings{do2024skateformer,
+  title={Skateformer: skeletal-temporal transformer for human action recognition},
+  author={Do, Jeonghyeok and Kim, Munchurl},
+  booktitle={European Conference on Computer Vision},
+  pages={401--420},
+  year={2024},
+  organization={Springer}
+}
+```
+
 # References
 
 [1] A. Desai et al., “ASL Citizen: A Community-Sourced Dataset for Advancing Isolated Sign Language Recognition,” Advances in Neural Information Processing Systems, vol. 36, pp. 76893--76907, 2023.
