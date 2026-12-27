@@ -19,7 +19,7 @@ Thank you for visiting our repository! This is code for my work in the VLM Resea
 | SignRep [10] | 55.6M* | 81.37% | 96.11% | N/R | 0.8805 | 0.9084 |
 | SignEcho [11] | N/R | 82.16% | N/R | N/R | N/R | N/R |
 
-N/R = Not Reported in primary paper. N/A = Not Applicable.
+N/R = Not Reported in primary paper.
 
 \* We obtain model parameters by loading released model weights.
 
