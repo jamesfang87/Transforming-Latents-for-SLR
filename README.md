@@ -57,7 +57,7 @@ Here, `--skip_raw_baseline` skips the zero-training raw keypoint prototype basel
 
 # Acknowledgement
 
-We use [SkateFormer](https://github.com/KAIST-VICLab/SkateFormer) as our human pose backbone. Many thanks to their authors for their work and open-sourcing their code.
+We use [SkateFormer](https://github.com/KAIST-VICLab/SkateFormer) as our human pose backbone. Many thanks to their authors for their work and open-sourcing their code. We also use [ArcFace](https://github.com/deepinsight/insightface) as a way to increase discrimination between minimal pairs.
 ```bib
 @inproceedings{do2024skateformer,
   title={Skateformer: skeletal-temporal transformer for human action recognition},
@@ -66,6 +66,16 @@ We use [SkateFormer](https://github.com/KAIST-VICLab/SkateFormer) as our human p
   pages={401--420},
   year={2024},
   organization={Springer}
+}
+```
+
+```bib
+@inproceedings{deng2019arcface,
+  title={Arcface: Additive angular margin loss for deep face recognition},
+  author={Deng, Jiankang and Guo, Jia and Xue, Niannan and Zafeiriou, Stefanos},
+  booktitle={Proceedings of the IEEE/CVF conference on computer vision and pattern recognition},
+  pages={4690--4699},
+  year={2019}
 }
 ```
 
