@@ -27,7 +27,7 @@ N/R = Not Reported in primary paper. N/A = Not Applicable.
 
 # Quickstart
 To train and reproduce our results, you can use the `train.py` script in `src`.
-Here is the setting we used (trained on an RTX 2060):
+Here are the settings we used (trained on an RTX 2060):
 ```bash
 python src/train.py \
   --data_root data/ASL-Citizen \
@@ -42,7 +42,7 @@ python src/train.py \
 ```
 
 To do evaluation, use the `eval.py` script in `src`.
-Here is the settings that we used:
+Here are the settings that we used:
 ```bash
 python src/eval.py \
   --data_root data/ASL-Citizen \
@@ -58,7 +58,7 @@ Here, `--skip_raw_baseline` skips the zero-training raw keypoint prototype basel
 # Acknowledgement
 
 We use [SkateFormer](https://github.com/KAIST-VICLab/SkateFormer) as our human pose backbone. Many thanks to their authors for their work and open-sourcing their code.
-```bibtext
+```bib
 @inproceedings{do2024skateformer,
   title={Skateformer: skeletal-temporal transformer for human action recognition},
   author={Do, Jeonghyeok and Kim, Munchurl},
